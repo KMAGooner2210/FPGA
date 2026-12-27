@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Kết quả 8 bit có dấu khi tổng thật tăng dần</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="760" height="290" fill="#ffffff"/><text x="185" y="21.2" text-anchor="middle" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">a) Quay vòng</tspan></text>
+<polyline points="40,145 355,145" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="340" y="132.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">tổng thật</tspan></text>
+<polyline points="195,262 195,34" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="203" y="44.2" text-anchor="start" font-size="12" fill="#6b7785"><tspan dy="0">kết quả</tspan></text>
+<polyline points="50,85 340,85" fill="none" stroke="#6b7785" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="48" y="89.2" text-anchor="end" font-size="12" fill="#1f2933"><tspan dy="0">127</tspan></text>
+<polyline points="50,205 340,205" fill="none" stroke="#6b7785" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="48" y="209.2" text-anchor="end" font-size="12" fill="#1f2933"><tspan dy="0">−128</tspan></text>
+<text x="565" y="21.2" text-anchor="middle" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">b) Bão hòa</tspan></text>
+<polyline points="420,145 735,145" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="720" y="132.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">tổng thật</tspan></text>
+<polyline points="575,262 575,34" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="583" y="44.2" text-anchor="start" font-size="12" fill="#6b7785"><tspan dy="0">kết quả</tspan></text>
+<polyline points="430,85 720,85" fill="none" stroke="#6b7785" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="428" y="89.2" text-anchor="end" font-size="12" fill="#1f2933"><tspan dy="0">127</tspan></text>
+<polyline points="430,205 720,205" fill="none" stroke="#6b7785" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="428" y="209.2" text-anchor="end" font-size="12" fill="#1f2933"><tspan dy="0">−128</tspan></text>
+<polyline points="75,145 135,85" fill="none" stroke="#1d5fa8" stroke-width="2.6"/>
+<polyline points="135,85 135,205" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="135,205 255,85" fill="none" stroke="#1d5fa8" stroke-width="2.6"/>
+<polyline points="255,85 255,205" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="255,205 315,145" fill="none" stroke="#1d5fa8" stroke-width="2.6"/>
+<polyline points="445,205 515,205 635,85 715,85" fill="none" stroke="#1d5fa8" stroke-width="2.6"/>
+<text x="185" y="284.6" text-anchor="middle" font-size="13" fill="#b3261e"><tspan dy="0">vượt 127 thì nhảy về −128</tspan></text>
+<text x="565" y="284.6" text-anchor="middle" font-size="13" fill="#2e7d32"><tspan dy="0">giữ ở giá trị biên</tspan></text></svg>

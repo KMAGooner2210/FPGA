@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="780" height="250" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Chèn thanh ghi vào đường dữ liệu</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="780" height="250" fill="#ffffff"/><text x="20" y="19.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">a) Trước</tspan></text>
+<rect x="90" y="30" width="56" height="60" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="118.0" y="65.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FF</tspan></text>
+<polyline points="110.0,90 118.0,79 126.0,90" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="230" y="35" width="270" height="50" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="365.0" y="64.9" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">logic và dây: 6,4 ns</tspan></text>
+<rect x="590" y="30" width="56" height="60" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="618.0" y="65.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FF</tspan></text>
+<polyline points="610.0,90 618.0,79 626.0,90" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="146,60 230,60" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="500,60 590,60" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="665" y="64.9" text-anchor="start" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">142,9 MHz</tspan></text>
+<text x="20" y="139.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">b) Sau</tspan></text>
+<rect x="90" y="150" width="56" height="60" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="118.0" y="185.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FF</tspan></text>
+<polyline points="110.0,210 118.0,199 126.0,210" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="185" y="155" width="120" height="50" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="245.0" y="184.9" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">3,2 ns</tspan></text>
+<rect x="345" y="150" width="56" height="60" rx="4" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="373.0" y="185.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FF</tspan></text>
+<polyline points="365.0,210 373.0,199 381.0,210" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="440" y="155" width="110" height="50" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="495.0" y="184.9" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">3,2 ns</tspan></text>
+<rect x="590" y="150" width="56" height="60" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="618.0" y="185.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FF</tspan></text>
+<polyline points="610.0,210 618.0,199 626.0,210" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<polyline points="146,180 185,180" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="305,180 345,180" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="401,180 440,180" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="550,180 590,180" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="665" y="184.9" text-anchor="start" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">263,2 MHz</tspan></text>
+<text x="373" y="234.6" text-anchor="middle" font-size="13" fill="#b3261e"><tspan dy="0">thanh ghi chèn thêm</tspan></text></svg>

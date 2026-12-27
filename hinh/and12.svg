@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>AND 12 đầu vào bằng ba LUT6</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="560" height="250" fill="#ffffff"/><rect x="180" y="25" width="90" height="80" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="225.0" y="70.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">LUT6</tspan></text>
+<text x="75" y="69.9" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">a</tspan><tspan dy="4" font-size="10">0</tspan><tspan dy="-4"> … a</tspan><tspan dy="4" font-size="10">5</tspan></text>
+<polyline points="130,35 180,35" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,47 180,47" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,59 180,59" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,71 180,71" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,83 180,83" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,95 180,95" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="180" y="145" width="90" height="80" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="225.0" y="190.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">LUT6</tspan></text>
+<text x="75" y="189.9" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">a</tspan><tspan dy="4" font-size="10">6</tspan><tspan dy="-4"> … a</tspan><tspan dy="4" font-size="10">11</tspan></text>
+<polyline points="130,155 180,155" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,167 180,167" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,179 180,179" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,191 180,191" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,203 180,203" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="130,215 180,215" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<rect x="360" y="85" width="90" height="80" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="405.0" y="130.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">LUT6</tspan></text>
+<polyline points="270,65 320,65 320,112 360,112" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="270,185 320,185 320,138 360,138" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="450,125 510,125" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="525" y="130.2" text-anchor="middle" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">y</tspan></text>
+<text x="225" y="244.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">tầng 1</tspan></text>
+<text x="405" y="244.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">tầng 2</tspan></text></svg>

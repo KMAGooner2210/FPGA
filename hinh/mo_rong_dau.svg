@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Mở rộng bằng 0 và mở rộng dấu</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="760" height="250" fill="#ffffff"/><text x="20" y="30.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">a) Không dấu: thêm 0</tspan></text>
+<rect x="20" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="38.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="56" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="74.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="92" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="110.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="128" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="146.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="164" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="182.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="200" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="218.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="236" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="254.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="272" y="55" width="36" height="36" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="290.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="308" y="55" width="36" height="36" rx="0" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="326.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="344" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="362.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="380" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="398.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="416" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="434.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="452" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="470.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="488" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="506.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="524" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="542.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="560" y="55" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="578.0" y="78.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<text x="608" y="77.9" text-anchor="start" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">0x00F6 = 246</tspan></text>
+<text x="20" y="150.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">b) Có dấu: lặp bit dấu</tspan></text>
+<rect x="20" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="38.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="56" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="74.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="92" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="110.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="128" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="146.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="164" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="182.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="200" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="218.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="236" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="254.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="272" y="175" width="36" height="36" rx="0" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="290.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="308" y="175" width="36" height="36" rx="0" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="326.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="344" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="362.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="380" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="398.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="416" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="434.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="452" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="470.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<rect x="488" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="506.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="524" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="542.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="560" y="175" width="36" height="36" rx="0" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="578.0" y="198.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<text x="608" y="197.9" text-anchor="start" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">0xFFF6 = −10</tspan></text>
+<path d="M326,175 C326,150 180,150 166,172" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="250" y="149.2" text-anchor="start" font-size="12" fill="#b3261e"><tspan dy="0">bit dấu</tspan></text>
+<text x="452" y="240.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">mẫu gốc 0xF6</tspan></text>
+<text x="164" y="240.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">phần thêm vào</tspan></text></svg>

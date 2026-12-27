@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 230" width="780" height="230" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Cấu trúc của máy trạng thái</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="780" height="230" fill="#ffffff"/><rect x="130" y="50" width="140" height="80" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="200.0" y="85.8" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">logic trạng</tspan></text>
+<text x="200.0" y="104.0" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">thái kế tiếp</tspan></text>
+<rect x="360" y="50" width="110" height="80" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="415.0" y="85.5" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">thanh ghi</tspan></text>
+<text x="415.0" y="105.0" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">trạng thái</tspan></text>
+<polyline points="407.0,130 415.0,119 423.0,130" fill="none" stroke="#1f2933" stroke-width="1.6"/>
+<rect x="570" y="50" width="110" height="80" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="625.0" y="85.8" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">logic</tspan></text>
+<text x="625.0" y="104.0" text-anchor="middle" font-size="14" fill="#1f2933"><tspan dy="0">đầu ra</tspan></text>
+<polyline points="60,70 130,70" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="45" y="75.2" text-anchor="middle" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">x</tspan></text>
+<polyline points="270,90 360,90" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="470,90 570,90" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="680,90 740,90" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="755" y="95.2" text-anchor="middle" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">z</tspan></text>
+<circle cx="520" cy="90" r="3.8" fill="#1f2933"/>
+<polyline points="520,90 520,200 100,200 100,110 130,110" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="310" y="219.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">trạng thái hiện tại</tspan></text>
+<circle cx="85" cy="70" r="3.8" fill="#1f2933"/>
+<polyline points="85,70 85,22 625,22 625,50" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)" stroke-dasharray="5 4"/>
+<text x="360" y="16.2" text-anchor="middle" font-size="12" fill="#b3261e"><tspan dy="0">chỉ có ở kiểu Mealy</tspan></text></svg>

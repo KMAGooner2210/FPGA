@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Ý nghĩa các phần của mã XC7A100T-1CSG324C</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="760" height="260" fill="#ffffff"/><rect x="25" y="40" width="70" height="56" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="60.0" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">XC</tspan></text>
+<polyline points="60.0,96 60.0,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="60.0" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">hãng</tspan></text>
+<rect x="107" y="40" width="57" height="56" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="135.5" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">7</tspan></text>
+<polyline points="135.5,96 135.5,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="135.5" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">thế hệ</tspan></text>
+<rect x="176" y="40" width="57" height="56" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="204.5" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">A</tspan></text>
+<polyline points="204.5,96 204.5,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="204.5" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">dòng</tspan></text>
+<text x="204.5" y="172.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">Artix</tspan></text>
+<rect x="245" y="40" width="96" height="56" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="293.0" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">100T</tspan></text>
+<polyline points="293.0,96 293.0,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="293.0" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">cỡ chip</tspan></text>
+<rect x="353" y="40" width="70" height="56" rx="4" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="388.0" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">−1</tspan></text>
+<polyline points="388.0,96 388.0,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="388.0" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">speed</tspan></text>
+<text x="388.0" y="172.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">grade</tspan></text>
+<rect x="435" y="40" width="83" height="56" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="476.5" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">CSG</tspan></text>
+<polyline points="476.5,96 476.5,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="476.5" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">loại vỏ</tspan></text>
+<rect x="530" y="40" width="83" height="56" rx="4" fill="#fff4d6" stroke="#1f2933" stroke-width="1.8"/>
+<text x="571.5" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">324</tspan></text>
+<polyline points="571.5,96 571.5,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="571.5" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">số chân</tspan></text>
+<rect x="625" y="40" width="57" height="56" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="653.5" y="75.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">C</tspan></text>
+<polyline points="653.5,96 653.5,135" fill="none" stroke="#6b7785" stroke-width="1.8"/>
+<text x="653.5" y="154.6" text-anchor="middle" font-size="13" fill="#1f2933"><tspan dy="0">nhiệt độ</tspan></text>
+<text x="380" y="229.9" text-anchor="middle" font-size="14" fill="#1d5fa8"><tspan dy="0">Trong Vivado, mã này được viết là xc7a100tcsg324-1</tspan></text></svg>

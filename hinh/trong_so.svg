@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 215" width="720" height="215" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Trọng số của các bit</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="720" height="215" fill="#ffffff"/><text x="15" y="29.9" text-anchor="start" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">trọng số</tspan></text>
+<text x="15" y="76.9" text-anchor="start" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">bit</tspan></text>
+<text x="15" y="139.9" text-anchor="start" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">đóng góp</tspan></text>
+<text x="141" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">128</tspan></text>
+<rect x="105" y="50" width="72" height="44" rx="0" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="141.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polyline points="141,94 141,120" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#a2e7d32)"/>
+<text x="141" y="140.2" text-anchor="middle" font-size="15" fill="#2e7d32" font-weight="bold"><tspan dy="0">128</tspan></text>
+<text x="213" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">64</tspan></text>
+<rect x="177" y="50" width="72" height="44" rx="0" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="213.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polyline points="213,94 213,120" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#a2e7d32)"/>
+<text x="213" y="140.2" text-anchor="middle" font-size="15" fill="#2e7d32" font-weight="bold"><tspan dy="0">64</tspan></text>
+<text x="285" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">32</tspan></text>
+<rect x="249" y="50" width="72" height="44" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="285.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<text x="285" y="140.2" text-anchor="middle" font-size="15" fill="#6b7785"><tspan dy="0">0</tspan></text>
+<text x="357" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">16</tspan></text>
+<rect x="321" y="50" width="72" height="44" rx="0" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="357.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polyline points="357,94 357,120" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#a2e7d32)"/>
+<text x="357" y="140.2" text-anchor="middle" font-size="15" fill="#2e7d32" font-weight="bold"><tspan dy="0">16</tspan></text>
+<text x="429" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">8</tspan></text>
+<rect x="393" y="50" width="72" height="44" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="429.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<text x="429" y="140.2" text-anchor="middle" font-size="15" fill="#6b7785"><tspan dy="0">0</tspan></text>
+<text x="501" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">4</tspan></text>
+<rect x="465" y="50" width="72" height="44" rx="0" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="501.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polyline points="501,94 501,120" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#a2e7d32)"/>
+<text x="501" y="140.2" text-anchor="middle" font-size="15" fill="#2e7d32" font-weight="bold"><tspan dy="0">4</tspan></text>
+<text x="573" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">2</tspan></text>
+<rect x="537" y="50" width="72" height="44" rx="0" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="573.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polyline points="573,94 573,120" fill="none" stroke="#2e7d32" stroke-width="1.8" marker-end="url(#a2e7d32)"/>
+<text x="573" y="140.2" text-anchor="middle" font-size="15" fill="#2e7d32" font-weight="bold"><tspan dy="0">2</tspan></text>
+<text x="645" y="30.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<rect x="609" y="50" width="72" height="44" rx="0" fill="#eceff1" stroke="#1f2933" stroke-width="1.8"/>
+<text x="645.0" y="79.0" text-anchor="middle" font-size="20" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<text x="645" y="140.2" text-anchor="middle" font-size="15" fill="#6b7785"><tspan dy="0">0</tspan></text>
+<text x="393" y="190.9" text-anchor="middle" font-size="17" fill="#1f2933" font-weight="bold"><tspan dy="0">128 + 64 + 16 + 4 + 2 = 214</tspan></text></svg>

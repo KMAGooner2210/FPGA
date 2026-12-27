@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="700" height="250" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Hai bank I/O với hai điện áp VCCO</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="700" height="250" fill="#ffffff"/><rect x="230" y="40" width="240" height="160" rx="4" fill="#fafbfc" stroke="#1f2933" stroke-width="1.8"/>
+<text x="350.0" y="125.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">logic bên trong FPGA</tspan></text>
+<rect x="150" y="40" width="80" height="160" rx="4" fill="#fdeaea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="190.0" y="125.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">bank</tspan></text>
+<polyline points="190,14 190,40" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="200" y="18.6" text-anchor="start" font-size="13" fill="#b3261e"><tspan dy="0">VCCO = 3,3 V</tspan></text>
+<polyline points="150,70 100,70" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="150,120 100,120" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="150,170 100,170" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="50" y="124.5" text-anchor="middle" font-size="13" fill="#1f2933" font-weight="bold"><tspan dy="0">LVCMOS33</tspan></text>
+<rect x="470" y="40" width="80" height="160" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="510.0" y="125.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">bank</tspan></text>
+<polyline points="510,14 510,40" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="520" y="18.6" text-anchor="start" font-size="13" fill="#b3261e"><tspan dy="0">VCCO = 1,8 V</tspan></text>
+<polyline points="550,70 600,70" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="550,120 600,120" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<polyline points="550,170 600,170" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="650" y="124.5" text-anchor="middle" font-size="13" fill="#1f2933" font-weight="bold"><tspan dy="0">LVCMOS18</tspan></text>
+<text x="350" y="232.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">mỗi bank chỉ có một VCCO</tspan></text></svg>

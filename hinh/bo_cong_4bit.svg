@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 215" width="790" height="215" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Bộ cộng 4 bit có nhớ lan truyền</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="790" height="215" fill="#ffffff"/><rect x="560" y="75" width="90" height="60" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="605.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FA0</tspan></text>
+<polyline points="585,38 585,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="585" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">a</tspan><tspan dy="4" font-size="11">0</tspan></text>
+<polyline points="625,38 625,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="625" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">b</tspan><tspan dy="4" font-size="11">0</tspan></text>
+<polyline points="605,135 605,175" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="605" y="194.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">s</tspan><tspan dy="4" font-size="11">0</tspan></text>
+<rect x="410" y="75" width="90" height="60" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="455.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FA1</tspan></text>
+<polyline points="435,38 435,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="435" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">a</tspan><tspan dy="4" font-size="11">1</tspan></text>
+<polyline points="475,38 475,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="475" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">b</tspan><tspan dy="4" font-size="11">1</tspan></text>
+<polyline points="455,135 455,175" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="455" y="194.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">s</tspan><tspan dy="4" font-size="11">1</tspan></text>
+<polyline points="560,105 500,105" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="530" y="94.2" text-anchor="middle" font-size="15" fill="#b3261e"><tspan dy="0">c</tspan><tspan dy="4" font-size="11">1</tspan></text>
+<rect x="260" y="75" width="90" height="60" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="305.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FA2</tspan></text>
+<polyline points="285,38 285,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="285" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">a</tspan><tspan dy="4" font-size="11">2</tspan></text>
+<polyline points="325,38 325,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="325" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">b</tspan><tspan dy="4" font-size="11">2</tspan></text>
+<polyline points="305,135 305,175" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="305" y="194.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">s</tspan><tspan dy="4" font-size="11">2</tspan></text>
+<polyline points="410,105 350,105" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="380" y="94.2" text-anchor="middle" font-size="15" fill="#b3261e"><tspan dy="0">c</tspan><tspan dy="4" font-size="11">2</tspan></text>
+<rect x="110" y="75" width="90" height="60" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="155.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">FA3</tspan></text>
+<polyline points="135,38 135,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="135" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">a</tspan><tspan dy="4" font-size="11">3</tspan></text>
+<polyline points="175,38 175,75" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="175" y="29.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">b</tspan><tspan dy="4" font-size="11">3</tspan></text>
+<polyline points="155,135 155,175" fill="none" stroke="#1f2933" stroke-width="1.8" marker-end="url(#a1f2933)"/>
+<text x="155" y="194.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">s</tspan><tspan dy="4" font-size="11">3</tspan></text>
+<polyline points="260,105 200,105" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="230" y="94.2" text-anchor="middle" font-size="15" fill="#b3261e"><tspan dy="0">c</tspan><tspan dy="4" font-size="11">3</tspan></text>
+<polyline points="110,105 50,105" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="34" y="110.2" text-anchor="middle" font-size="15" fill="#b3261e"><tspan dy="0">c</tspan><tspan dy="4" font-size="11">4</tspan></text>
+<polyline points="710,105 650,105" fill="none" stroke="#b3261e" stroke-width="1.8" marker-end="url(#ab3261e)"/>
+<text x="726" y="110.2" text-anchor="middle" font-size="15" fill="#b3261e"><tspan dy="0">c</tspan><tspan dy="4" font-size="11">0</tspan></text></svg>
