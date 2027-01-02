@@ -152,7 +152,7 @@ Ghi giờ thật của phần 1, rồi nhân lại cho các phần sau.
   - 1.1.5.2 Thu hẹp số
   - 1.1.5.3 Độ rộng của kết quả
   - 1.1.5.4 Lỗi độ rộng thường gặp
-- 1.1.6 Thực hành mô phỏng bộ cộng 8 bit `[LAB]`
+- 1.1.6 Thực hành bộ cộng 8 bit `[LAB]`
 - 1.1.7 Bài tập `[BT]`
 
 ### Bài 1.2 Logic tổ hợp

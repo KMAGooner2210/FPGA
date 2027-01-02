@@ -7,7 +7,7 @@
 
 | Chương | Bài | Bài giảng | Lời giải | Lab |
 |---|---|---|---|---|
-| [1. Nền tảng mạch số](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/) | [1.1 Hệ đếm và số nhị phân](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/bai_1_1_he_dem_va_so_nhi_phan.md) | Bản thảo | [Có](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/loi_giai/bai_1_1.md) | [Đã mô phỏng](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/lab/add8/) |
+| [1. Nền tảng mạch số](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/) | [1.1 Hệ đếm và số nhị phân](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/bai_1_1_he_dem_va_so_nhi_phan.md) | Bản thảo | [Có](phan_1_nhap_mon/chuong_01_nen_tang_mach_so/loi_giai/bai_1_1.md) | Làm trên giấy; mã nguồn bổ sung sau |
 | | 1.2 Logic tổ hợp | Chưa soạn | | |
 | | 1.3 Logic tuần tự | Chưa soạn | | |
 | | 1.4 Máy trạng thái và thời gian | Chưa soạn | | |

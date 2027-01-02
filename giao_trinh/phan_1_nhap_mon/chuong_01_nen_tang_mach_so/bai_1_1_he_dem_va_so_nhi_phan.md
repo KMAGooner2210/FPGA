@@ -1,6 +1,6 @@
 # Bài 1.1 Hệ đếm và số nhị phân
 
-[Chương 1](README.md) · [Lời giải](loi_giai/bai_1_1.md) · [Mã nguồn lab](lab/add8/)
+[Chương 1](README.md) · [Lời giải](loi_giai/bai_1_1.md)
 
 **Mục tiêu.** Sau bài này, người học có thể:
 
@@ -860,77 +860,49 @@ Tính trung bình hai số không dấu 8 bit, 200 và 100, bằng cách cộng 
 - b) Mở rộng số không dấu 0x85 từ 8 lên 16 bit.
 - c) Tổng của 5 số 10 bit cần bao nhiêu bit?
 
-## 1.1.6 Thực hành mô phỏng bộ cộng 8 bit
+## 1.1.6 Thực hành bộ cộng 8 bit
 
-Mã nguồn đã có sẵn trong [`lab/add8/`](lab/add8/). Người học chạy mô phỏng, đối chiếu với kết quả tính tay, rồi cố ý làm hỏng mạch để xem lỗi bị phát hiện như thế nào. Thời lượng: 45 phút. Bài này không cần board.
+> Mã nguồn và kết quả mô phỏng sẽ được bổ sung sau khi người biên soạn tự làm xong. Hiện tại bài này làm trên giấy.
 
-### 1.1.6.1 Mục đích và chuẩn bị
+### 1.1.6.1 Mục đích và yêu cầu
 
 **a) Mục đích**
 
 - Xem cùng một phép cộng ở ba cách đọc: hex, không dấu và có dấu.
-- Kiểm chứng cờ C và cờ V đã học ở mục 1.1.4.
-- Thấy được vì sao vài phép thử đúng chưa chứng minh mạch đúng.
+- Dự đoán đúng cờ C và cờ V đã học ở mục 1.1.4.
 
-**b) Công cụ và file**
+**b) Yêu cầu đối với mạch**
 
-| Thành phần | Vai trò |
-|---|---|
-| Icarus Verilog, GTKWave | Mô phỏng và xem dạng sóng, có trong OSS CAD Suite, đặt ở `~/tools/oss-cad-suite` |
-| `lab/add8/rtl/add8.sv` | Bộ cộng 8 bit |
-| `lab/add8/tb/tb_add8.sv` | Chương trình thử (testbench): đưa số vào, in và tự chấm kết quả |
-| `lab/add8/scripts/chay_mo_phong.sh` | Lệnh chạy |
+| Tín hiệu | Chiều | Độ rộng | Mô tả |
+|---|---|---|---|
+| `i_a`, `i_b` | vào | 8 | Hai số hạng |
+| `o_s` | ra | 8 | Tổng, giữ 8 bit thấp |
+| `o_c` | ra | 1 | Cờ nhớ C |
+| `o_v` | ra | 1 | Cờ tràn V |
 
-*Bảng 1.18. Các file của bài thực hành.*
+*Bảng 1.18. Giao diện của bộ cộng 8 bit.*
 
-**c) Dự đoán trước khi chạy**
+### 1.1.6.2 Dự đoán trên giấy
 
-Tính tay kết quả hex, C và V của bốn phép cộng sau và ghi ra giấy: 0x10 + 0x20; 0xF0 + 0x20; 0x64 + 0x32; 0x80 + 0x90.
+1. Tính tay từng phép cộng trong Bảng 1.19 theo từng cột bit, ghi cả bit nhớ.
+2. Điền kết quả hex, giá trị theo hai cách hiểu, cờ C và cờ V.
+3. Tự thêm một phép cộng có C = 1, V = 0 và một phép cộng có C = 0, V = 1.
 
-### 1.1.6.2 Các bước tiến hành
+| Phép cộng | Kết quả hex | Không dấu | Có dấu | C | V |
+|---|---|---|---|---|---|
+| 0x10 + 0x20 | | | | | |
+| 0xF0 + 0x20 | | | | | |
+| 0x64 + 0x32 | | | | | |
+| 0x80 + 0x90 | | | | | |
+| 0x7F + 0x01 | | | | | |
 
-| Bước | Thao tác | Kết quả phải quan sát được |
-|---|---|---|
-| 1 | Mở terminal trong thư mục `lab/add8` của chương này | |
-| 2 | `./scripts/chay_mo_phong.sh` | Bốn dòng kết quả, dòng cuối `So loi: 0` |
-| 3 | So từng dòng với dự đoán trên giấy | Khớp cả hex, C và V |
-| 4 | Trong `tb/tb_add8.sv`, dưới dòng "Them phep cong cua nguoi hoc tai day", thêm `thu(8'h7F, 8'h01);` rồi chạy lại | Thêm một dòng, kết quả 80 |
-| 5 | Tự thêm một phép cộng có C = 1, V = 0 và một phép cộng có C = 0, V = 1 | Cờ đúng như yêu cầu |
-| 6 | `./scripts/chay_mo_phong.sh +vet_can` | `Da thu du 65536 phep cong`, `So loi: 0` |
-| 7 | Trong `rtl/add8.sv`, sửa dòng `assign o_v` thành `assign o_v = o_c;` rồi lặp lại bước 6 | Nhiều dòng `LOI`, số lỗi khác 0 |
-| 8 | Khôi phục dòng `assign o_v`, chạy lại bước 6 | `So loi: 0` |
+*Bảng 1.19. Bảng dự đoán.*
 
-*Bảng 1.19. Các bước thực hành.*
-
-Xem dạng sóng (không bắt buộc): chạy `~/tools/oss-cad-suite/bin/gtkwave build/add8.vcd`, thêm tín hiệu `s` hai lần. Bấm chuột phải vào từng tín hiệu, mở **Data Format**, chọn **Decimal** cho một tín hiệu và **Signed Decimal** cho tín hiệu còn lại.
-
-### 1.1.6.3 Kết quả và nhận xét
-
-**a) Kết quả cần thấy ở bước 2**
-
-```text
-     hex      |    khong dau    |       co dau       | co
- 10 + 20 = 30 |  16 +  32 =  48 |   16 +   32 =   48 | C=0 V=0
- f0 + 20 = 10 | 240 +  32 =  16 |  -16 +   32 =   16 | C=1 V=0
- 64 + 32 = 96 | 100 +  50 = 150 |  100 +   50 = -106 | C=0 V=1
- 80 + 90 = 10 | 128 + 144 =  16 | -128 + -112 =   16 | C=1 V=1
-So loi: 0
-```
-
-**b) Nghiệm thu**
-
-- [ ] Bốn dòng đầu khớp với dự đoán trên giấy.
-- [ ] Dòng `7f + 01` cho kết quả 80, C = 0, V = 1.
-- [ ] Hai phép cộng tự thêm có đúng cờ yêu cầu.
-- [ ] Bước 6 và bước 8 đều ghi `So loi: 0`; bước 7 báo lỗi.
-
-**c) Câu hỏi phân tích**
+### 1.1.6.3 Câu hỏi phân tích
 
 1. Vì sao cột hex giống nhau cho cả hai cách hiểu?
-2. Mạch hỏng ở bước 7 vẫn cho đúng hai trong bốn phép cộng ban đầu. Đó là hai phép nào? Điều này nói gì về việc chỉ thử vài trường hợp?
-3. File `add8.sv` tính V bằng cách so dấu, không dùng (1.8). Hai cách có tương đương không? Giải thích bằng Bảng 1.13.
-
-**Trạng thái mã nguồn:** đã lint bằng Verilator và đã mô phỏng đủ 65 536 trường hợp bằng Icarus Verilog; chưa tổng hợp bằng Vivado, chưa chạy trên board.
+2. Giả sử mạch bị nối nhầm nên `o_v` luôn bằng `o_c`. Những phép nào trong Bảng 1.19 vẫn cho kết quả đúng? Điều này nói gì về việc chỉ thử vài trường hợp?
+3. Có thể tính V bằng cách so dấu thay cho công thức (1.8). Hai cách có tương đương không? Giải thích bằng Bảng 1.13.
 
 ## 1.1.7 Bài tập
 

@@ -42,11 +42,19 @@ Chữ số 5 đóng góp 500, vì trọng số của hàng trăm là 10² = 100.
 
 ## Thực hành 1.1.6
 
-1. Mạch chỉ tạo ra một mẫu bit. Có dấu hay không dấu là cách testbench in mẫu đó.
-2. Hai phép 0x10 + 0x20 và 0x80 + 0x90 vẫn đúng, vì ở đó C tình cờ bằng V. Nếu chỉ thử hai phép này, mạch hỏng vẫn được coi là đúng. Chạy đủ 65 536 trường hợp cho thấy mạch hỏng sai ở 32 512 trường hợp; con số 32 514 in ra gồm thêm 2 lỗi của bốn phép cộng đầu, vốn được thử hai lần.
-3. Tương đương. Trong Bảng 1.13, hai dòng tràn đúng là hai dòng có hai bit dấu giống nhau và dấu kết quả khác. Cũng chỉ ở hai dòng đó, c(n) khác c(n−1).
+| Phép cộng | Kết quả hex | Không dấu | Có dấu | C | V |
+|---|---|---|---|---|---|
+| 0x10 + 0x20 | 0x30 | 48, đúng | 48, đúng | 0 | 0 |
+| 0xF0 + 0x20 | 0x10 | 16, sai (thật: 272) | 16, đúng | 1 | 0 |
+| 0x64 + 0x32 | 0x96 | 150, đúng | −106, sai (thật: 150) | 0 | 1 |
+| 0x80 + 0x90 | 0x10 | 16, sai (thật: 272) | 16, sai (thật: −240) | 1 | 1 |
+| 0x7F + 0x01 | 0x80 | 128, đúng | −128, sai (thật: 128) | 0 | 1 |
 
-Ví dụ cho bước 5: `thu(8'hFF, 8'h02);` có C = 1, V = 0; `thu(8'h70, 8'h20);` có C = 0, V = 1.
+Ví dụ cho bước 3: 0xFF + 0x02 có C = 1, V = 0; 0x70 + 0x20 có C = 0, V = 1.
+
+1. Mạch chỉ tạo ra một mẫu bit. Có dấu hay không dấu là cách người đọc hiểu mẫu đó.
+2. Hai phép 0x10 + 0x20 và 0x80 + 0x90 vẫn đúng, vì ở đó C tình cờ bằng V. Nếu chỉ thử hai phép này, mạch hỏng vẫn được coi là đúng.
+3. Tương đương. Trong Bảng 1.13, hai dòng tràn đúng là hai dòng có hai bit dấu giống nhau và dấu kết quả khác. Cũng chỉ ở hai dòng đó, c(n) khác c(n−1).
 
 ## Bài tập 1.1.7
 
