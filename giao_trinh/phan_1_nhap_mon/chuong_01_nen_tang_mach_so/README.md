@@ -10,7 +10,7 @@ Mọi thiết kế FPGA đều được tạo từ hai loại mạch: mạch t�
 | Bài | Nội dung | Trạng thái |
 |---|---|---|
 | [1.1](bai_1_1_he_dem_va_so_nhi_phan.md) | Hệ đếm và số nhị phân · [lời giải](loi_giai/bai_1_1.md) | Bản thảo |
-| 1.2 | Logic tổ hợp | Chưa soạn |
+| [1.2](bai_1_2_logic_to_hop.md) | Logic tổ hợp · [lời giải](loi_giai/bai_1_2.md) | Bản thảo |
 | 1.3 | Logic tuần tự | Chưa soạn |
 | 1.4 | Máy trạng thái và thời gian | Chưa soạn |
 

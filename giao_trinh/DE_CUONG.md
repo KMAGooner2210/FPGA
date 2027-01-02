@@ -161,6 +161,7 @@ Ghi giờ thật của phần 1, rồi nhân lại cho các phần sau.
   - 1.2.1.2 Các cổng logic cơ bản
   - 1.2.1.3 Bảng sự thật
   - 1.2.1.4 Biểu thức dạng tổng các tích
+  - 1.2.1.5 Tín hiệu tích cực mức thấp
 - 1.2.2 Rút gọn biểu thức logic `[LT]`
   - 1.2.2.1 Các quy tắc đại số Boole
   - 1.2.2.2 Định lý De Morgan

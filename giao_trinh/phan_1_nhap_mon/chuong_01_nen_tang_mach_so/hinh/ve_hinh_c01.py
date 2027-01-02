@@ -164,3 +164,131 @@ for y, t, p, c, r in ((15, 'a) Không dấu: thêm 0', '0', '#eceff1', '0x00F6 =
 f.curve('M326,175 C326,150 180,150 166,172', RED); f.text(250, 145, 'bit dấu', 'start', 12, RED)
 f.text(452, 236, 'mẫu gốc 0xF6', size=13, fill=GRAY); f.text(164, 236, 'phần thêm vào', size=13, fill=GRAY)
 f.save()
+
+# ===== Bài 1.2 =====
+f = Fig('xung_nhieu', 700, 200, 'Xung nhiễu do trễ của cổng NOT')
+A = '000011111110000'; N = '111111000000111'; W, X0 = 38, 100
+Y = ''.join(str(int(p) & int(q)) for p, q in zip(A, N))
+f.box(X0 + W*4, 12, W*2, 150, '', FR, r=0, stroke=FR)
+for y, t, s_, c in ((40, 'a', A, INK), (90, 'NOT a', N, INK), (140, 'y', Y, RED)):
+    f.text(20, y, t, 'start', bold=True); f.wave(y, X0, W, [int(k) for k in s_], c)
+f.text(X0 + W*5, 180, 'trễ của cổng NOT', size=13, fill=RED)
+f.save()
+
+f = Fig('cong_logic', 780, 250, 'Ký hiệu các cổng logic')
+for k, (g, m) in enumerate((('NOT', 'đảo'), ('AND', 'tất cả'), ('OR', 'ít nhất một'), ('XOR', 'khác nhau'), ('NAND', 'đảo của AND'), ('NOR', 'đảo của OR'), ('XNOR', 'giống nhau'))):
+    x, y = 45 + 195*(k % 4) + (97 if k > 3 else 0), 20 + 120*(k//4)
+    if g == 'NOT': f.line((x-25, y+22), (x, y+22))
+    else:
+        for d in (12, 32): f.line((x-25, y+d), (x+(6 if 'OR' in g else 0) - (8 if g[0] == 'X' else 0), y+d))
+    e = f.gate(x, y, g); f.line((e, y+22), (e+25, y+22))
+    f.text(x+25, y+64, g, bold=True); f.text(x+25, y+83, m, size=12, fill=GRAY)
+f.save()
+
+f = Fig('mach_bieu_quyet', 620, 260, 'Mạch biểu quyết hai trên ba')
+Y = {'a': 34, 'b': 114, 'c': 214}; X = {'a': 80, 'b': 110, 'c': 140}
+for n in 'abc': f.text(25, Y[n], n, bold=True)
+G = ((22, 'a', 'b'), (102, 'b', 'c'), (182, 'a', 'c'))
+use = {'a': [34, 194], 'b': [54, 114], 'c': [134, 214]}
+for n in 'abc':
+    f.line((36, Y[n]), (X[n], Y[n])); ys = use[n] + [Y[n]]
+    f.line((X[n], min(ys)), (X[n], max(ys)))
+    for yy in use[n]: f.line((X[n], yy), (220, yy)); f.dot(X[n], yy)
+for i, (y, p, q) in enumerate(G):
+    e = f.gate(220, y, 'AND'); f.text(300, y+8, f'{p}·{q}', size=13)
+    ty = 104 + 20*i; f.line((e, y+22), (330, y+22), (330, ty), (392 if i != 1 else 395, ty)) if i != 1 else f.line((e, y+22), (395, y+22))
+f.box(388, 90, 74, 68, 'OR', FG); f.line((462, 124), (530, 124), arrow=True); f.text(545, 124, 'y', bold=True)
+f.save()
+
+def kmap(f, x, y, rows, cols, vals, corner, w=70, h=48):
+    f.text(x-8, y-14, corner, 'end', 14, bold=True)
+    for j, c in enumerate(cols): f.text(x+w*(j+.5), y-14, c, size=14, bold=True)
+    for i, r in enumerate(rows):
+        f.text(x-14, y+h*(i+.5), r, 'end', 14, bold=True)
+        f.cells(x, y+h*i, w, h, vals[i], ['#ffffff' if v == '0' else '#eceff1' if v == 'X' else FY for v in vals[i]], 17)
+C4 = ('00', '01', '11', '10')
+f = Fig('karnaugh_3', 560, 190, 'Bìa Karnaugh ba biến')
+kmap(f, 110, 50, '01', C4, ('0110', '0111'), 'a \\ bc')
+f.group(184, 54, 132, 88, BLUE); f.group(254, 102, 132, 40, RED)
+f.text(420, 74, 'nhóm 4 ô: c', 'start', 14, BLUE, True); f.text(420, 122, 'nhóm 2 ô: a·b', 'start', 14, RED, True)
+f.text(250, 170, 'f = c + a·b', bold=True)
+f.save()
+
+f = Fig('karnaugh_4', 600, 290, 'Bìa Karnaugh bốn biến có ô tùy chọn')
+kmap(f, 110, 50, C4, C4, ('0000', '0111', 'XXXX', '11XX'), 'ab \\ cd')
+f.group(113, 150, 274, 90, GREEN); f.group(184, 102, 132, 88, BLUE); f.group(254, 106, 132, 80, RED)
+for y, t, c in ((120, 'nhóm 4 ô: b·d', BLUE), (155, 'nhóm 4 ô: b·c', RED), (190, 'nhóm 8 ô: a', GREEN)): f.text(420, y, t, 'start', 14, c, True)
+f.text(250, 268, 'g = a + b·d + b·c', bold=True)
+f.save()
+
+f = Fig('mux', 740, 270, 'Mux 2:1 và mux 4:1 ghép từ ba mux 2:1')
+f.mux(90, 60, 50, 110)
+for y, t in ((87, 'a'), (142, 'b')): f.line((45, y), (90, y), arrow=True); f.text(32, y, t)
+f.line((115, 205), (115, 162), arrow=True, color=BLUE); f.text(115, 218, 's', fill=BLUE); f.line((140, 115), (185, 115), arrow=True); f.text(198, 115, 'y')
+f.text(115, 250, 'a) Mux 2:1', bold=True)
+for y, p in ((15, ('d_{0}', 'd_{1}')), (125, ('d_{2}', 'd_{3}'))):
+    f.mux(360, y, 45, 90)
+    for k, t in enumerate(p): f.line((315, y+22+45*k), (360, y+22+45*k), arrow=True); f.text(298, y+22+45*k, t)
+f.mux(540, 60, 50, 110)
+f.line((405, 60), (470, 60), (470, 87), (540, 87), arrow=True); f.line((405, 170), (470, 170), (470, 142), (540, 142), arrow=True)
+f.line((382, 226), (382, 208), arrow=True, color=BLUE); f.text(382, 236, 's_{0}', fill=BLUE); f.line((430, 218), (382, 218), color=BLUE) ; f.line((430, 218), (430, 112), (382, 112), (382, 98), arrow=True, color=BLUE)
+f.line((565, 205), (565, 162), arrow=True, color=BLUE); f.text(565, 218, 's_{1}', fill=BLUE); f.line((590, 115), (650, 115), arrow=True); f.text(664, 115, 'y')
+f.text(520, 255, 'b) Mux 4:1', bold=True)
+f.save()
+
+f = Fig('decoder', 520, 220, 'Decoder 2 bit với mã 10')
+f.box(170, 20, 120, 170, 'decoder\n2 → 4', FG)
+for y, t, v in ((70, 's_{1}', 1), (140, 's_{0}', 0)): f.line((90, y), (170, y), arrow=True, color=RED if v else INK); f.text(60, y, f'{t} = {v}')
+for i in range(4):
+    y = 42 + 42*i; on = i == 2
+    f.line((290, y), (360, y), arrow=True, color=RED if on else GRAY); f.text(372, y, f'y_{{{i}}} = {int(on)}', 'start', bold=on, fill=RED if on else GRAY)
+f.save()
+
+f = Fig('so_sanh_bang', 560, 300, 'Bộ so sánh bằng 4 bit')
+for i in range(4):
+    y = 12 + 70*i
+    for d, n in ((12, 'a'), (32, 'b')): f.line((90, y+d), (152, y+d)); f.text(72, y+d, f'{n}_{{{i}}}', size=14)
+    e = f.gate(156, y, 'XNOR'); ty = 106 + 22*i
+    v = 290 - 16*min(i, 3-i); f.line((e, y+22), (v, y+22), (v, ty), (360, ty))
+f.box(360, 92, 70, 92, 'AND', FB); f.line((430, 138), (490, 138), arrow=True); f.text(510, 138, 'eq', bold=True)
+f.save()
+
+f = Fig('bo_cong_day_du', 680, 270, 'Cấu tạo bộ cộng đầy đủ')
+for y, t in ((42, 'a'), (62, 'b'), (110, 'c_{vào}')): f.text(35, y, t, bold=True)
+f.line((55, 42), (166, 42)); f.line((55, 62), (166, 62)); e = f.gate(170, 30, 'XOR', FY)
+f.line((e, 52), (386, 52)); f.text(262, 38, 'a ⊕ b', size=13, fill=GRAY)
+f.line((65, 110), (340, 110), (340, 72), (386, 72)); e = f.gate(390, 40, 'XOR', FY); f.line((e, 62), (600, 62), arrow=True); f.text(618, 62, 's', bold=True)
+f.dot(300, 52); f.line((300, 52), (300, 142), (390, 142)); f.dot(320, 110); f.line((320, 110), (320, 162), (390, 162)); f.gate(390, 130, 'AND')
+f.dot(110, 42); f.line((110, 42), (110, 232), (390, 232)); f.dot(130, 62); f.line((130, 62), (130, 212), (390, 212)); f.gate(390, 200, 'AND')
+f.line((440, 152), (480, 152), (480, 177), (516, 177)); f.line((440, 222), (480, 222), (480, 197), (516, 197))
+e = f.gate(510, 165, 'OR', FG); f.line((e, 187), (600, 187), arrow=True); f.text(625, 187, 'c_{ra}', bold=True)
+f.save()
+
+def adder(name, sub):
+    o = 110 if sub else 0
+    f = Fig(name, 790, 215 + o + (55 if sub else 0), 'Bộ cộng/trừ 4 bit' if sub else 'Bộ cộng 4 bit có nhớ lan truyền')
+    y = 75 + o
+    for i in range(4):
+        x = 560 - 150*i
+        f.box(x, y, 90, 60, f'FA{i}')
+        f.line((x+25, 38), (x+25, y), arrow=True); f.text(x+25, 24, f'a_{{{i}}}')
+        if sub:
+            f.box(x+45, 95, 50, 34, 'XOR', FY, 13)
+            f.line((x+57, 38), (x+57, 95), arrow=True); f.text(x+57, 24, f'b_{{{i}}}')
+            f.line((x+83, 62), (x+83, 95), arrow=True, color=BLUE)
+            f.line((x+70, 129), (x+70, y), arrow=True)
+            if i < 3: f.add(f'<circle cx="{x+83}" cy="62" r="3.8" fill="{BLUE}"/>')
+        else:
+            f.line((x+65, 38), (x+65, y), arrow=True); f.text(x+65, 24, f'b_{{{i}}}')
+        f.line((x+45, y+60), (x+45, y+100), arrow=True); f.text(x+45, y+114, f's_{{{i}}}')
+        if i: f.line((x+150, y+30), (x+90, y+30), arrow=True, color=RED); f.text(x+120, y+14, f'c_{{{i}}}', fill=RED)
+    f.line((110, y+30), (50, y+30), arrow=True, color=RED); f.text(34, y+30, 'c_{4}', fill=RED)
+    if sub:
+        f.line((193, 62), (735, 62), color=BLUE); f.text(752, 62, 'M', fill=BLUE, bold=True)
+        f.add(f'<circle cx="710" cy="62" r="3.8" fill="{BLUE}"/>')
+        f.line((710, 62), (710, y+30), (650, y+30), arrow=True, color=BLUE); f.text(720, y+30, 'c_{0} = M', 'start', 13, BLUE)
+        f.text(280, y+162, 'C = c_{4}', bold=True); f.text(500, y+162, 'V = c_{4} XOR c_{3}', bold=True)
+    else:
+        f.line((710, y+30), (650, y+30), arrow=True, color=RED); f.text(726, y+30, 'c_{0}', fill=RED)
+    f.save()
+adder('bo_cong_4bit', False); adder('loi_giai_1_2_5', True)

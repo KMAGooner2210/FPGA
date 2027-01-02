@@ -1,6 +1,6 @@
 # Bài 1.1 Hệ đếm và số nhị phân
 
-[Chương 1](README.md) · [Lời giải](loi_giai/bai_1_1.md)
+[Chương 1](README.md) · [Bài sau: 1.2](bai_1_2_logic_to_hop.md) · [Lời giải](loi_giai/bai_1_1.md)
 
 **Mục tiêu.** Sau bài này, người học có thể:
 

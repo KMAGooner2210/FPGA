@@ -6,7 +6,7 @@ Giáo trình tiếng Việt tự học FPGA, đi từ bit và cổng logic đế
 - **Công cụ:** Vivado/Vitis 2025.2, Icarus Verilog, Verilator, GTKWave
 - **Cần biết trước:** toán phổ thông và lập trình cơ bản
 
-> Giáo trình đang được biên soạn. Hiện đã có bài 1.1 (bản thảo) và project nháy LED.
+> Giáo trình đang được biên soạn. Hiện đã có bài 1.1 và 1.2 (bản thảo) và project nháy LED.
 
 ## Bắt đầu
 
