@@ -1,0 +1,25 @@
+# Vivado / Vitis: sinh ra khi build
+build/
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+xsim.dir/
+_ide/
+# Mo phong
+*.vcd
+*.fst
+*.vvp
+obj_dir/
+sim_build/
+__pycache__/
+clockInfo.txt
+# Ghi chep ca nhan, chi giu trong may
+nghien_cuu/
+docs/notes/

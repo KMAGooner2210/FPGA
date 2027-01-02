@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Nhóm 8 bit là 8 dây</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="760" height="300" fill="#ffffff"/><rect x="20" y="30" width="100" height="235" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="70.0" y="143.0" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">mạch</tspan></text>
+<text x="70.0" y="162.5" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">gửi</tspan></text>
+<rect x="330" y="30" width="100" height="235" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="380.0" y="143.0" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">mạch</tspan></text>
+<text x="380.0" y="162.5" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">nhận</tspan></text>
+<polyline points="120,48 330,48" fill="none" stroke="#1d5fa8" stroke-width="1.8" marker-end="url(#a1d5fa8)"/>
+<text x="150" y="42.9" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 7</tspan></text>
+<text x="225" y="42.9" text-anchor="middle" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">1</tspan></text>
+<polyline points="120,76 330,76" fill="none" stroke="#1d5fa8" stroke-width="1.8" marker-end="url(#a1d5fa8)"/>
+<text x="150" y="70.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 6</tspan></text>
+<text x="225" y="70.9" text-anchor="middle" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">1</tspan></text>
+<polyline points="120,104 330,104" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="150" y="98.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 5</tspan></text>
+<text x="225" y="98.9" text-anchor="middle" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">0</tspan></text>
+<polyline points="120,132 330,132" fill="none" stroke="#1d5fa8" stroke-width="1.8" marker-end="url(#a1d5fa8)"/>
+<text x="150" y="126.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 4</tspan></text>
+<text x="225" y="126.9" text-anchor="middle" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">1</tspan></text>
+<polyline points="120,160 330,160" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="150" y="154.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 3</tspan></text>
+<text x="225" y="154.9" text-anchor="middle" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">0</tspan></text>
+<polyline points="120,188 330,188" fill="none" stroke="#1d5fa8" stroke-width="1.8" marker-end="url(#a1d5fa8)"/>
+<text x="150" y="182.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 2</tspan></text>
+<text x="225" y="182.9" text-anchor="middle" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">1</tspan></text>
+<polyline points="120,216 330,216" fill="none" stroke="#1d5fa8" stroke-width="1.8" marker-end="url(#a1d5fa8)"/>
+<text x="150" y="210.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 1</tspan></text>
+<text x="225" y="210.9" text-anchor="middle" font-size="14" fill="#1d5fa8" font-weight="bold"><tspan dy="0">1</tspan></text>
+<polyline points="120,244 330,244" fill="none" stroke="#6b7785" stroke-width="1.8" marker-end="url(#a6b7785)"/>
+<text x="150" y="238.8" text-anchor="middle" font-size="11" fill="#6b7785"><tspan dy="0">bit 0</tspan></text>
+<text x="225" y="238.9" text-anchor="middle" font-size="14" fill="#1f2933" font-weight="bold"><tspan dy="0">0</tspan></text>
+<text x="225" y="289.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">vẽ đủ 8 dây</tspan></text>
+<rect x="490" y="110" width="80" height="75" rx="4" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.8"/>
+<text x="530.0" y="143.0" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">mạch</tspan></text>
+<text x="530.0" y="162.5" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">gửi</tspan></text>
+<rect x="670" y="110" width="80" height="75" rx="4" fill="#e6f4ea" stroke="#1f2933" stroke-width="1.8"/>
+<text x="710.0" y="143.0" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">mạch</tspan></text>
+<text x="710.0" y="162.5" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">nhận</tspan></text>
+<polyline points="570,148 670,148" fill="none" stroke="#1f2933" stroke-width="3" marker-end="url(#a1f2933)"/>
+<polyline points="611,160 625,136" fill="none" stroke="#1f2933" stroke-width="2"/>
+<text x="618" y="127.2" text-anchor="middle" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">8</tspan></text>
+<text x="620" y="289.6" text-anchor="middle" font-size="13" fill="#6b7785"><tspan dy="0">vẽ gọn</tspan></text></svg>
