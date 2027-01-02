@@ -194,6 +194,7 @@ Ghi giờ thật của phần 1, rồi nhân lại cho các phần sau.
   - 1.3.3.2 Tín hiệu clock enable
   - 1.3.3.3 Thứ tự ưu tiên
   - 1.3.3.4 Xung tick
+  - 1.3.3.5 Phân tích mạch nháy LED
 - 1.3.4 Bài tập `[BT]`
 
 ### Bài 1.4 Máy trạng thái và thời gian

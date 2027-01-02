@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Bộ đếm có reset và clock enable</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="720" height="250" fill="#ffffff"/><text x="12" y="18.2" text-anchor="start" font-size="12" fill="#6b7785"><tspan dy="0">chu kỳ</tspan></text>
+<text x="119.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">0</tspan></text>
+<text x="197.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">1</tspan></text>
+<text x="275.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">2</tspan></text>
+<text x="353.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">3</tspan></text>
+<text x="431.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">4</tspan></text>
+<text x="509.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">5</tspan></text>
+<text x="587.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">6</tspan></text>
+<text x="665.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">7</tspan></text>
+<text x="15" y="55.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">clk</tspan></text>
+<text x="15" y="110.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">rst</tspan></text>
+<text x="15" y="165.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">ce</tspan></text>
+<text x="15" y="220.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">q</tspan></text>
+<polyline points="80,64 80,64 80,36 119.0,36 119.0,64 158,64 158,36 197.0,36 197.0,64 236,64 236,36 275.0,36 275.0,64 314,64 314,36 353.0,36 353.0,64 392,64 392,36 431.0,36 431.0,64 470,64 470,36 509.0,36 509.0,64 548,64 548,36 587.0,36 587.0,64 626,64 626,36 665.0,36 665.0,64 704,64" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polyline points="80,91 158,91 158,119 236,119 236,119 314,119 314,119 392,119 392,119 470,119 470,119 548,119 548,91 626,91 626,119 704,119" fill="none" stroke="#b3261e" stroke-width="2"/>
+<polyline points="80,174 158,174 158,146 236,146 236,174 314,174 314,146 392,146 392,146 470,146 470,174 548,174 548,146 626,146 626,146 704,146" fill="none" stroke="#1d5fa8" stroke-width="2"/>
+<polygon points="80,215 86,201 152,201 158,215 152,229 86,229" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="119.0" y="220.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">?</tspan></text>
+<polygon points="158,215 164,201 230,201 236,215 230,229 164,229" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="197.0" y="220.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<polygon points="236,215 242,201 386,201 392,215 386,229 242,229" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="314.0" y="220.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polygon points="392,215 398,201 464,201 470,215 464,229 398,229" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="431.0" y="220.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">2</tspan></text>
+<polygon points="470,215 476,201 620,201 626,215 620,229 476,229" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="548.0" y="220.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">3</tspan></text>
+<polygon points="626,215 632,201 698,201 704,215 698,229 632,229" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="665.0" y="220.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text></svg>

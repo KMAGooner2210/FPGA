@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 235" width="720" height="235" role="img" font-family="'DejaVu Sans', 'Noto Sans', Arial, sans-serif"><title>Bộ đếm modulo 6</title><defs><marker id="a1f2933" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker><marker id="a1d5fa8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5fa8"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a2e7d32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><marker id="a6b7785" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/></marker></defs><rect width="720" height="235" fill="#ffffff"/><text x="15" y="18.2" text-anchor="start" font-size="12" fill="#6b7785"><tspan dy="0">chu kỳ</tspan></text>
+<text x="128.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">0</tspan></text>
+<text x="204.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">1</tspan></text>
+<text x="280.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">2</tspan></text>
+<text x="356.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">3</tspan></text>
+<text x="432.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">4</tspan></text>
+<text x="508.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">5</tspan></text>
+<text x="584.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">6</tspan></text>
+<text x="660.0" y="18.2" text-anchor="middle" font-size="12" fill="#6b7785"><tspan dy="0">7</tspan></text>
+<text x="15" y="55.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">clk</tspan></text>
+<text x="15" y="110.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">q</tspan></text>
+<text x="15" y="160.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">q = 5</tspan></text>
+<text x="15" y="210.2" text-anchor="start" font-size="15" fill="#1f2933" font-weight="bold"><tspan dy="0">q</tspan><tspan dy="-6" font-size="11">+</tspan></text>
+<polyline points="90,64 90,64 90,36 128.0,36 128.0,64 166,64 166,36 204.0,36 204.0,64 242,64 242,36 280.0,36 280.0,64 318,64 318,36 356.0,36 356.0,64 394,64 394,36 432.0,36 432.0,64 470,64 470,36 508.0,36 508.0,64 546,64 546,36 584.0,36 584.0,64 622,64 622,36 660.0,36 660.0,64 698,64" fill="none" stroke="#1f2933" stroke-width="1.8"/>
+<polygon points="90,105 96,91 160,91 166,105 160,119 96,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="128.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<polygon points="166,105 172,91 236,91 242,105 236,119 172,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="204.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polygon points="242,105 248,91 312,91 318,105 312,119 248,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="280.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">2</tspan></text>
+<polygon points="318,105 324,91 388,91 394,105 388,119 324,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="356.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">3</tspan></text>
+<polygon points="394,105 400,91 464,91 470,105 464,119 400,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="432.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">4</tspan></text>
+<polygon points="470,105 476,91 540,91 546,105 540,119 476,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="508.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">5</tspan></text>
+<polygon points="546,105 552,91 616,91 622,105 616,119 552,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="584.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<polygon points="622,105 628,91 692,91 698,105 692,119 628,119" fill="#e8f1fb" stroke="#1f2933" stroke-width="1.6"/>
+<text x="660.0" y="110.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polyline points="90,169 166,169 166,169 242,169 242,169 318,169 318,169 394,169 394,169 470,169 470,141 546,141 546,169 622,169 622,169 698,169" fill="none" stroke="#b3261e" stroke-width="2"/>
+<polygon points="90,205 96,191 160,191 166,205 160,219 96,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="128.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polygon points="166,205 172,191 236,191 242,205 236,219 172,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="204.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">2</tspan></text>
+<polygon points="242,205 248,191 312,191 318,205 312,219 248,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="280.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">3</tspan></text>
+<polygon points="318,205 324,191 388,191 394,205 388,219 324,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="356.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">4</tspan></text>
+<polygon points="394,205 400,191 464,191 470,205 464,219 400,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="432.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">5</tspan></text>
+<polygon points="470,205 476,191 540,191 546,205 540,219 476,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="508.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">0</tspan></text>
+<polygon points="546,205 552,191 616,191 622,205 616,219 552,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="584.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">1</tspan></text>
+<polygon points="622,205 628,191 692,191 698,205 692,219 628,219" fill="#fff4d6" stroke="#1f2933" stroke-width="1.6"/>
+<text x="660.0" y="210.2" text-anchor="middle" font-size="15" fill="#1f2933"><tspan dy="0">2</tspan></text></svg>

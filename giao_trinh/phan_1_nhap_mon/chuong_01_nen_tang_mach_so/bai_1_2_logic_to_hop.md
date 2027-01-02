@@ -1,6 +1,6 @@
 # Bài 1.2 Logic tổ hợp
 
-[Chương 1](README.md) · [Bài trước: 1.1](bai_1_1_he_dem_va_so_nhi_phan.md) · [Lời giải](loi_giai/bai_1_2.md)
+[Chương 1](README.md) · [Bài trước: 1.1](bai_1_1_he_dem_va_so_nhi_phan.md) · [Bài sau: 1.3](bai_1_3_logic_tuan_tu.md) · [Lời giải](loi_giai/bai_1_2.md)
 
 **Mục tiêu.** Sau bài này, người học có thể:
 

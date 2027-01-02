@@ -292,3 +292,145 @@ def adder(name, sub):
         f.line((710, y+30), (650, y+30), arrow=True, color=RED); f.text(726, y+30, 'c_{0}', fill=RED)
     f.save()
 adder('bo_cong_4bit', False); adder('loi_giai_1_2_5', True)
+
+# ===== Bài 1.3 =====
+f = Fig('clock', 700, 170, 'Tín hiệu clock')
+X, W = 70, 140
+f.text(25, 75, 'clk', bold=True); f.clock(75, X, W, 4, 25)
+for i in range(4): f.line((X+W*i, 74), (X+W*i, 66), arrow=True, color=RED, w=2.4)
+f.dim(X+W, X+2*W, 128, 'T = 20 ns', ty=16); f.line((X+W, 104), (X+W, 135), dash=True, color=GRAY); f.line((X+2*W, 104), (X+2*W, 135), dash=True, color=GRAY)
+f.text(X+W, 34, 'cạnh lên', size=13, fill=RED); f.text(X+W*1.5+38, 34, 'cạnh xuống', size=13, fill=GRAY)
+f.save()
+
+f = Fig('hai_ff', 720, 330, 'Hai flip-flop nối tiếp')
+f.ff(200, 15, 70, 66, 'FF1'); f.ff(400, 15, 70, 66, 'FF2')
+f.line((130, 48), (200, 48), arrow=True); f.text(116, 48, 'd'); f.line((270, 48), (400, 48), arrow=True); f.text(335, 34, 'q_{1}'); f.line((470, 48), (550, 48), arrow=True); f.text(568, 48, 'q_{2}')
+f.line((130, 105), (435, 105), (435, 81), arrow=True); f.dot(235, 105); f.line((235, 105), (235, 81), arrow=True); f.text(112, 105, 'clk')
+X, W = 90, 120
+for i in range(5): f.text(X+W*(i+.5), 132, str(i), size=12, fill=GRAY)
+f.text(12, 132, 'chu kỳ', 'start', 12, GRAY)
+for i in range(1, 5): f.line((X+W*i, 142), (X+W*i, 318), dash=True, color=GRAY, w=1)
+for y, t in ((162, 'clk'), (207, 'd'), (252, 'q_{1}'), (297, 'q_{2}')): f.text(20, y, t, 'start', bold=True)
+f.clock(162, X, W, 5); f.wave(207, X, W, [1,0,0,0,0]); f.wave(252, X, W, [0,1,0,0,0], BLUE); f.wave(297, X, W, [0,0,1,0,0], GREEN)
+f.save()
+
+f = Fig('latch_ff', 720, 290, 'Đáp ứng của latch và flip-flop với cùng đầu vào')
+X, W = 130, 70
+clk = [0,0,1,1,0,0,1,1]; d = [1,1,1,0,0,0,1,0]
+latch, ff, q, r = [], [], 0, 0
+for i in range(8):
+    if clk[i]: q = d[i]
+    if clk[i] and not clk[i-1]: r = d[i-1]
+    latch.append(q); ff.append(r)
+for i in range(8): f.text(X+W*(i+.5), 14, str(i+1), size=12, fill=GRAY)
+f.text(15, 14, 'khoảng', 'start', 12, GRAY)
+for x in (2, 6): f.add(f'<rect x="{X+W*x}" y="28" width="{2*W}" height="225" fill="{FY}"/>')
+for x in (2, 6): f.line((X+W*x, 26), (X+W*x, 258), dash=True, color=RED, w=1.4)
+for y, t, v, c in ((52,'clk',clk,INK),(110,'d',d,INK),(170,'q (latch)',latch,BLUE),(230,'q (flip-flop)',ff,GREEN)):
+    f.text(15, y, t, 'start', bold=True, size=14); f.wave(y, X, W, v, c)
+f.text(X+W*2, 273, 'cạnh lên', size=12, fill=RED); f.text(X+W*6, 273, 'cạnh lên', size=12, fill=RED)
+f.save()
+
+f = Fig('cau_truc_tuan_tu', 700, 230, 'Cấu trúc chung của mạch tuần tự đồng bộ')
+f.box(170, 45, 170, 90, 'Logic tính\ngiá trị kế tiếp', FG); f.ff(430, 45, 110, 90, 'n flip-flop')
+f.line((85, 70), (170, 70), arrow=True); f.text(76, 70, 'đầu vào', 'end')
+f.line((340, 90), (430, 90), arrow=True); f.text(385, 74, 'q^{+}')
+f.line((540, 90), (650, 90), arrow=True); f.text(665, 90, 'q')
+f.dot(595, 90); f.line((595, 90), (595, 200), (120, 200), (120, 112), (170, 112), arrow=True)
+f.line((485, 170), (485, 135), arrow=True); f.text(485, 182, 'clk')
+f.save()
+
+f = Fig('dem_mod_n', 720, 285, 'Cấu tạo bộ đếm modulo N')
+f.box(150, 58, 90, 44, '+ 1', FG); f.box(140, 180, 120, 44, '= N − 1 ?', FG)
+f.mux(350, 45, 45, 140)
+f.line((240, 80), (350, 80), arrow=True); f.text(295, 64, 'q + 1', size=14)
+f.line((315, 150), (350, 150), arrow=True); f.text(303, 150, '0')
+f.line((260, 202), (372, 202), (372, 177), arrow=True)
+f.ff(480, 80, 100, 70, 'n flip-flop', FY)
+f.line((395, 115), (480, 115), arrow=True); f.text(437, 99, 'q^{+}')
+f.line((580, 115), (670, 115), arrow=True); f.text(684, 115, 'q')
+f.dot(620, 115); f.line((620, 115), (620, 260), (80, 260), (80, 80), (150, 80), arrow=True)
+f.dot(80, 202); f.line((80, 202), (140, 202), arrow=True)
+f.line((530, 185), (530, 150), arrow=True); f.text(530, 197, 'clk')
+f.save()
+
+f = Fig('dem_mod_6', 720, 235, 'Bộ đếm modulo 6')
+X, W = 90, 76; q = [i % 6 for i in range(8)]
+f.text(15, 14, 'chu kỳ', 'start', 12, GRAY)
+for i in range(8): f.text(X+W*(i+.5), 14, str(i), size=12, fill=GRAY)
+for y, t in ((50,'clk'),(105,'q'),(155,'q = 5'),(205,'q^{+}')): f.text(15, y, t, 'start', bold=True)
+f.clock(50, X, W, 8); f.bus(105, X, W, q); f.wave(155, X, W, [v == 5 for v in q], RED); f.bus(205, X, W, [(v+1) % 6 for v in q], FY)
+f.save()
+
+f = Fig('thanh_ghi_dich', 760, 235, 'Thanh ghi dịch trái 4 bit')
+for i in range(4):
+    x = 520 - 150*i
+    f.ff(x, 40, 70, 66, f'q_{{{i}}}'); f.line((x+150, 73) if i else (690, 73), (x+70, 73), arrow=True); f.dot(x+35, 160); f.line((x+35, 160), (x+35, 106), arrow=True)
+f.text(705, 73, 'd', bold=True); f.line((70, 73), (30, 73), arrow=True); f.line((105, 160), (650, 160)); f.text(670, 160, 'clk')
+f.text(105, 22, 'MSB', size=13, fill=GRAY); f.text(555, 22, 'LSB', size=13, fill=GRAY)
+f.text(330, 205, 'Mỗi cạnh lên, mọi bit dịch một vị trí về phía MSB', size=13, fill=GRAY)
+f.save()
+
+f = Fig('ff_ce_rst', 740, 260, 'Mạch tương đương của flip-flop có clock enable và reset đồng bộ')
+f.mux(150, 60, 45, 110); f.mux(330, 40, 45, 110); f.ff(500, 60, 80, 74, 'FF')
+f.line((90, 142), (150, 142), arrow=True); f.text(76, 142, 'd', bold=True)
+f.line((195, 115), (270, 115), (270, 67), (330, 67), arrow=True); f.line((295, 122), (330, 122), arrow=True); f.text(283, 122, '0')
+f.line((375, 95), (500, 95), arrow=True); f.text(438, 79, 'q^{+}'); f.line((580, 95), (680, 95), arrow=True); f.text(696, 95, 'q', bold=True)
+f.dot(630, 95); f.line((630, 95), (630, 18), (110, 18), (110, 87), (150, 87), arrow=True)
+f.line((172, 210), (172, 162), arrow=True, color=BLUE); f.text(172, 224, 'ce', fill=BLUE, bold=True); f.line((352, 210), (352, 142), arrow=True, color=RED); f.text(352, 224, 'rst', fill=RED, bold=True)
+f.line((540, 175), (540, 134), arrow=True); f.text(540, 188, 'clk')
+f.save()
+
+f = Fig('song_rst_ce', 720, 250, 'Bộ đếm có reset và clock enable')
+X, W = 80, 78; rst = [1,0,0,0,0,0,1,0]; ce = [0,1,0,1,1,0,1,1]; q = ['?']
+for r, c in zip(rst, ce): q.append(0 if r else q[-1]+1 if c else q[-1])
+f.ticks(X, W, 8)
+for y, t in ((50, 'clk'), (105, 'rst'), (160, 'ce'), (215, 'q')): f.text(15, y, t, 'start', bold=True)
+f.clock(50, X, W, 8); f.wave(105, X, W, rst, RED); f.wave(160, X, W, ce, BLUE); f.bus(215, X, W, q[:8])
+f.save()
+
+f = Fig('tick', 790, 270, 'Xung cho phép (tick) thay cho clock chậm')
+X, W = 90, 74
+c = [i % 4 for i in range(9)]; tk = [v == 3 for v in c]; p = [sum(tk[:i]) for i in range(9)]
+for i in range(9): f.text(X + W*(i+.5), 14, str(i), size=12, fill=GRAY)
+f.text(12, 14, 'chu kỳ', 'start', 12, GRAY)
+for y, t in ((50, 'clk'), (105, 'c'), (155, 'tick'), (210, 'p')): f.text(20, y, t, 'start', bold=True)
+pts = []
+for i in range(9): pts += [(X+W*i, 64), (X+W*i, 36), (X+W*(i+.5), 36), (X+W*(i+.5), 64)]
+f.line(*pts, (X+W*9, 64))
+def bus(y, vals, fill):
+    i = 0
+    while i < len(vals):
+        j = i
+        while j < len(vals) and vals[j] == vals[i]: j += 1
+        a, b = X+W*i, X+W*j
+        f.add(f'<polygon points="{a},{y} {a+6},{y-14} {b-6},{y-14} {b},{y} {b-6},{y+14} {a+6},{y+14}" fill="{fill}" stroke="{INK}" stroke-width="1.6"/>')
+        f.text((a+b)/2, y, str(vals[i])); i = j
+bus(105, c, FB); bus(210, p, FY)
+pts = [(X, 169)]
+for i, v in enumerate(tk):
+    if v: pts += [(X+W*i, 169), (X+W*i, 141), (X+W*(i+1), 141), (X+W*(i+1), 169)]
+f.line(*pts, (X+W*9, 169), color=RED, w=2.2)
+for i, v in enumerate(tk):
+    if v: f.line((X+W*(i+1), 28), (X+W*(i+1), 236), dash=True, color=BLUE, w=1.4)
+f.text(X+W*4, 253, 'p cập nhật tại cạnh lên kết thúc xung tick', size=13, fill=BLUE)
+f.save()
+
+f = Fig('nhay_led', 810, 250, 'Sơ đồ mạch nháy LED')
+f.ff(70, 60, 140, 80, 'bộ đếm\nmodulo N'); f.ff(430, 60, 100, 80, 'led_on')
+f.line((210, 82), (430, 82), arrow=True, color=RED); f.text(320, 66, 'tick (q = N − 1)', fill=RED, size=14); f.text(440, 82, 'ce', 'start', 12, GRAY)
+f.text(440, 120, 'd', 'start', 12, GRAY)
+e = f.gate(330, 98, 'NOT', FG); f.line((e, 120), (430, 120), arrow=True)
+f.line((530, 100), (620, 100)); f.dot(560, 100); f.line((560, 100), (560, 195), (300, 195), (300, 120), (330, 120))
+f.line((20, 225), (480, 225), (480, 140), arrow=True); f.dot(140, 225); f.line((140, 225), (140, 140), arrow=True); f.text(75, 211, 'clk 50 MHz', size=13)
+f.dot(620, 100); f.line((620, 100), (620, 60), (640, 60)); e = f.gate(640, 38, 'NOT', FG); f.line((e, 60), (700, 60), arrow=True); f.text(706, 60, 'led_green_n', 'start', 13)
+f.line((620, 100), (620, 140), (700, 140), arrow=True); f.text(706, 140, 'led_red_n', 'start', 13)
+f.save()
+
+f = Fig('loi_giai_1_3_4', 620, 190, 'Mạch phát hiện cạnh lên')
+f.text(30, 45, 'i', bold=True); f.line((45, 45), (430, 45)); f.dot(100, 45); f.line((100, 45), (100, 105), (160, 105), arrow=True)
+f.ff(160, 70, 80, 70, 'FF'); f.line((240, 105), (310, 105)); f.text(275, 91, 'i_q', size=14)
+e = f.gate(310, 83, 'NOT', FG); f.line((e, 105), (400, 105), (400, 65), (430, 65))
+e = f.gate(430, 33, 'AND'); f.line((e, 55), (550, 55), arrow=True); f.text(568, 55, 'y', bold=True)
+f.line((200, 170), (200, 140), arrow=True); f.text(200, 180, 'clk', size=13)
+f.save()
